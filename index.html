@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Good Habits Start · TikTok</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#F6F5F1;--card:#FFFFFF;--line:#E4E1DA;--ink:#1C1B19;--muted:#5E5B55;--body:#3F3D39;--blue:#1F5FBF;--blue-soft:#EAF1FB;--blue-ink:#163F7E;--green:#1E5A2E;--green-soft:#E3F0E6;--track:#F1EFEA;--warm:#FBF1E8;--warm-line:#E9C9A9;--warm-ink:#7A3A10}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif}
+main{min-height:100vh;padding:40px 20px 64px}
+.wrap{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+p,h1,h2{margin:0}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.head{display:flex;flex-direction:column;gap:4px}
+h1{font-size:34px;font-weight:700;letter-spacing:-.02em}
+h2{font-size:22px;font-weight:700}
+.sub{font-size:15px;color:var(--muted);line-height:1.5}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.job{background:var(--ink);color:#fff;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.job .eyebrow{color:#CFCBC2}
+.job-title{font-size:30px;font-weight:700;line-height:1.25}
+.job-detail{font-size:17px;line-height:1.5;color:var(--line)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.tile-label{font-size:15px;font-weight:600;color:var(--muted)}
+.big{font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.good{font-size:16px;font-weight:600;color:var(--green)}
+.note{font-size:14px;line-height:1.45;color:var(--muted)}
+.row-between{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pill{font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.pill-ok{background:var(--green-soft);color:var(--green);display:inline-flex;align-items:center;gap:6px}
+.pill-blue{background:var(--blue);color:#fff}
+.pill-grey{background:var(--line);color:var(--body)}
+.bar{height:10px;background:var(--track);border-radius:999px;overflow:hidden}
+.bar>div{height:100%;border-radius:999px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.step{border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--ground);border:2px solid var(--line)}
+.step.active{border-color:var(--blue)}
+.step-title{font-size:18px;font-weight:700}
+.step .bar{height:8px;background:var(--line)}
+.step-detail{font-size:15px;line-height:1.45;color:var(--body)}
+.lead{font-size:16px;line-height:1.5;color:var(--body)}
+.next{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;padding:16px 18px;background:var(--ground);border-radius:12px}
+.next span.text{flex:1 1 300px;font-size:16px;line-height:1.5}
+.parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.part{border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;background:var(--ground);border:2px solid var(--line)}
+.part.now{background:var(--blue-soft);border-color:var(--blue)}
+.part .pill{align-self:flex-start}
+.part-name{font-size:26px;font-weight:700}
+.part-text{font-size:16px;line-height:1.45;color:var(--body)}
+.part-stat{font-size:15px;font-weight:600;color:var(--green)}
+.top{display:flex;flex-direction:column;gap:12px}
+.toprow{display:flex;align-items:center;gap:14px}
+.rank{width:36px;height:36px;flex-shrink:0;border-radius:999px;background:var(--ink);color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.who{width:220px;flex-shrink:0;display:flex;flex-direction:column;gap:1px;min-width:0}
+.who b{font-size:15px;font-weight:600}
+.who span{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{flex:1 1 auto;position:relative;height:28px;background:var(--track);border-radius:6px;min-width:60px}
+.track>div{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--blue)}
+.pct{width:56px;text-align:right;font-size:17px;font-weight:700}
+.fol{width:72px;flex-shrink:0;text-align:center;font-size:14px;font-weight:700;padding:5px 0;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.coming{background:var(--warm);border:1px solid var(--warm-line);border-radius:16px;padding:20px 24px;display:flex;flex-direction:column;gap:12px}
+.coming .eyebrow{color:var(--warm-ink);font-weight:700}
+.coming-item{display:flex;flex-direction:column;gap:6px;font-size:16px;line-height:1.5}
+.coming-item .bar{height:8px;background:#F1E0CF;max-width:420px}
+@media (max-width:620px){
+ .who{width:120px}
+ .fol{width:52px}
+ .pct{width:44px}
+ .big{font-size:44px}
+ .job-title{font-size:26px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="wrap" id="app" aria-live="polite">
+<p class="note">Loading…</p>
+</div>
+</main>
+<script>
+(function () {
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  var tick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>';
+  function pctBar(done, total, color) {
+    var w = total ? Math.min(100, Math.round(100 * done / total)) : 0;
+    return '<div class="bar" role="img" aria-label="' + esc(done + ' of ' + total) + '"><div style="width:' + w + '%;background:' + color + '"></div></div>';
+  }
+  function shortDate(iso) {
+    var d = new Date(iso + 'T12:00:00');
+    return d.toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
+  }
+
+  function render(d) {
+    var h = [];
+    h.push('<header><div class="head"><p class="eyebrow">' + esc(d.account) + ' · TikTok</p><h1>Good Habits Start</h1></div><p class="note">Updated ' + esc(d.updated) + '</p></header>');
+
+    h.push('<section class="job" aria-label="Your next step"><p class="eyebrow">Your one job right now</p><p class="job-title">' + esc(d.job.title) + '</p><p class="job-detail">' + esc(d.job.detail) + '</p></section>');
+
+    var w = d.watched, f = d.followers;
+    var up = w.pct != null && w.pct >= w.baseline;
+    var today = new Date().toISOString().slice(0, 10);
+    h.push('<section class="grid g2" aria-label="Goal">' +
+      '<div class="tile"><div class="row-between"><p class="tile-label">Watched, on average</p>' +
+      (up ? '<span class="pill pill-ok">' + tick + 'On track</span>' : '<span class="pill pill-grey">Below where we started</span>') + '</div>' +
+      '<p class="big">' + (w.pct == null ? '–' : esc(w.pct) + '%') + '</p>' +
+      '<p class="good"' + (up ? '' : ' style="color:var(--body)"') + '>' + (up ? 'Up from ' : 'Was ') + esc(w.baseline) + '% before</p>' +
+      '<p class="note">The goal: people watch more of each video. That is what spreads it.</p></div>' +
+      '<div class="tile"><p class="tile-label">Followers</p>' +
+      '<p class="big">' + (f.count == null ? '–' : esc(f.count.toLocaleString('en-US'))) + '</p>' +
+      '<p class="good">+' + esc(f.from_system) + ' from ' + esc(f.from_label.replace(/^Video /, 'Videos ')) + '</p>' +
+      '<div style="display:flex;flex-direction:column;gap:6px;margin-top:4px">' + pctBar(f.count || 0, f.milestone, 'var(--green)') +
+      '<p class="note">Next milestone: ' + esc(f.milestone.toLocaleString('en-US')) + ' (' + esc(f.milestone_note) + ')' +
+      (f.as_of && f.as_of !== today ? '. Count from ' + esc(shortDate(f.as_of)) + '.' : '') + '</p></div></div>' +
+      '</section>');
+
+    var t = d.test;
+    var steps = t.stages.map(function (s) {
+      var done = s.done >= s.total;
+      return '<li class="step' + (done ? '' : ' active') + '"><div class="row-between"><span class="step-title">' + esc(s.title) + '</span>' +
+        '<span class="pill ' + (done ? 'pill-ok' : (s.done ? 'pill-blue' : 'pill-grey')) + '">' + esc(s.state) + '</span></div>' +
+        pctBar(s.done, s.total, done ? 'var(--green)' : 'var(--blue)').replace('class="bar"', 'class="bar" style="height:8px;background:var(--line)"') +
+        '<span class="step-detail">' + esc(s.detail) + '</span></li>';
+    }).join('');
+    h.push('<section class="card" aria-label="The test we are in"><div class="head"><p class="eyebrow" style="color:var(--blue-ink)">The test we are in</p>' +
+      '<h2 style="font-size:24px">' + esc(t.name) + ' · ' + esc(t.range) + '</h2><p class="lead">' + esc(t.question) + '</p></div>' +
+      '<ol class="steps">' + steps + '</ol>' +
+      '<p style="font-size:16px;line-height:1.5"><strong>Answer:</strong> ' + esc(t.answer) + '</p>' +
+      (t.up_next ? '<div class="next"><span class="pill pill-grey">Up next</span><span class="text"><strong>' + esc(t.up_next.name) + (t.up_next.range ? ' · ' + esc(t.up_next.range) : '') + '.</strong> ' + esc(t.up_next.text) + '</span></div>' : '') +
+      '</section>');
+
+    var parts = d.system.map(function (p) {
+      var now = p.status === 'now';
+      var stat = (now && d.hold3 && d.hold3.pct != null && /hook/i.test(p.name)) ?
+        '<span class="part-stat">' + esc(d.hold3.pct) + '% still watching at 3 s (was ' + esc(d.hold3.baseline) + '%)</span>' : '';
+      return '<li class="part' + (now ? ' now' : '') + '"><span class="pill ' + (now ? 'pill-blue' : 'pill-grey') + '">' + (now ? 'Testing now' : (p.status === 'done' ? 'Tested' : 'Not tested yet')) + '</span>' +
+        '<span class="part-name">' + esc(p.name) + '</span><span class="part-text">' + esc(p.text) + '</span>' + stat + '</li>';
+    }).join('');
+    h.push('<section class="card" aria-label="The content system"><div class="head"><h2>The content system</h2><p class="sub">Every video has these three parts, in this order. We test one part at a time and keep whatever wins.</p></div><ol class="parts">' + parts + '</ol></section>');
+
+    var max = 50;
+    d.top.forEach(function (v) { if (v.pct > max) max = Math.ceil(v.pct / 10) * 10; });
+    var top = d.top.map(function (v) {
+      return '<div class="toprow"><span class="rank">' + esc(v.rank) + '</span><div class="who"><b>' + esc(v.name) + '</b><span>' + esc(v.topic) + '</span></div>' +
+        '<div class="track"><div style="width:' + (100 * v.pct / max).toFixed(1) + '%"></div></div><span class="pct">' + esc(v.pct) + '%</span><span class="fol">+' + esc(v.follows) + '</span></div>';
+    }).join('');
+    h.push('<section class="card" aria-label="Top 5 videos"><div class="head"><h2>Top 5 videos</h2><p class="sub">Ranked by how much people watched, the goal. A video needs 200 views to count. Green = new followers it brought.</p></div>' +
+      '<div class="top">' + (top || '<p class="note">No video has 200 views yet.</p>') + '</div>' +
+      '<p class="note">The idea: try lots of things, then keep making more of whatever sits here.</p></section>');
+
+    if (d.coming_up && d.coming_up.length) {
+      h.push('<section class="coming" aria-label="Coming up"><p class="eyebrow">Coming up</p>' + d.coming_up.map(function (c) {
+        return '<div class="coming-item"><span>' + esc(c.text) + '</span>' + (c.total ? pctBar(c.done, c.total, '#C4651F') : '') + '</div>';
+      }).join('') + '</section>');
+    }
+    document.getElementById('app').innerHTML = h.join('');
+  }
+
+  fetch('data.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(render)
+    .catch(function () {
+      document.getElementById('app').innerHTML = '<p class="note">The dashboard could not load its numbers. Try again in a minute.</p>';
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+ "updated": "Thu 12 Nov, 1:25 am",
+ "numbers_from": "2026-11-11",
+ "account": "@goodstarthabits",
+ "job": {
+  "title": "Film Videos 41 to 50.",
+  "detail": "The first set of ten for the next test. One hook each. Nothing else needs you."
+ },
+ "watched": {
+  "pct": 32,
+  "baseline": 24
+ },
+ "hold3": {
+  "pct": 67,
+  "baseline": 58
+ },
+ "followers": {
+  "count": 118,
+  "as_of": "2026-11-11",
+  "from_system": 42,
+  "from_label": "Video 01 to 09",
+  "milestone": 1000,
+  "milestone_note": "unlocks TikTok LIVE"
+ },
+ "test": {
+  "name": "Opening angle",
+  "range": "Videos 41 to 70",
+  "question": "Which opening angle keeps people watching: Myth, “That’s me” or “Not your fault”? One version per topic.",
+  "answer": "two days after the last video is posted.",
+  "stages": [
+   {
+    "title": "Write",
+    "done": 30,
+    "total": 30,
+    "state": "Done",
+    "detail": "All 30 topics scripted."
+   },
+   {
+    "title": "Film",
+    "done": 0,
+    "total": 30,
+    "state": "Not started",
+    "detail": "Next: Videos 41 to 50."
+   },
+   {
+    "title": "Edit",
+    "done": 0,
+    "total": 30,
+    "state": "Not started",
+    "detail": "Starts when the clips reach the Inbox."
+   },
+   {
+    "title": "Post",
+    "done": 0,
+    "total": 30,
+    "state": "Not started",
+    "detail": "0 of 30 videos out. 10 go out a day."
+   }
+  ],
+  "up_next": {
+   "name": "Pain point",
+   "range": "Videos 71 to 100",
+   "text": "Which problem the science is aimed at: work, relationships, health."
+  }
+ },
+ "system": [
+  {
+   "name": "1. Hook",
+   "text": "Stops the scroll in the first 3 seconds.",
+   "status": "now"
+  },
+  {
+   "name": "2. Retain",
+   "text": "The flaw: what most people get wrong. Keeps them watching.",
+   "status": "later"
+  },
+  {
+   "name": "3. Reward",
+   "text": "The better way: the fix they came for. Earns the save and the follow.",
+   "status": "later"
+  }
+ ],
+ "top": [
+  {
+   "rank": 1,
+   "name": "Video 03",
+   "topic": "What procrastination is about",
+   "pct": 46,
+   "follows": 4
+  },
+  {
+   "rank": 2,
+   "name": "Video 04",
+   "topic": "“Why am I like this?”",
+   "pct": 44,
+   "follows": 6
+  },
+  {
+   "rank": 3,
+   "name": "Video 09",
+   "topic": "What’s behind procrastination",
+   "pct": 38,
+   "follows": 7
+  },
+  {
+   "rank": 4,
+   "name": "Video 08",
+   "topic": "Sharing a goal",
+   "pct": 34,
+   "follows": 8
+  },
+  {
+   "rank": 5,
+   "name": "Video 05",
+   "topic": "Time estimates",
+   "pct": 32,
+   "follows": 11
+  }
+ ],
+ "coming_up": [
+  {
+   "text": "Still posting: Hook style · 18 of 85 out. Answer about a week after the last version is posted.",
+   "done": 18,
+   "total": 85
+  },
+  {
+   "text": "Your Higgsfield credits expire on 30 Nov. Decide what b-roll to make with them before then."
+  }
+ ]
+}
