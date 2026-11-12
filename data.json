@@ -1,13 +1,13 @@
 {
- "updated": "Thu 12 Nov, 1:25 am",
- "numbers_from": "2026-11-11",
+ "updated": "Thu 12 Nov, 9:05 pm",
+ "numbers_from": "2026-11-12",
  "account": "@goodstarthabits",
  "job": {
   "title": "Film Videos 41 to 50.",
   "detail": "The first set of ten for the next test. One hook each. Nothing else needs you."
  },
  "watched": {
-  "pct": 32,
+  "pct": 31,
   "baseline": 24
  },
  "hold3": {
@@ -17,8 +17,8 @@
  "followers": {
   "count": 118,
   "as_of": "2026-11-11",
-  "from_system": 42,
-  "from_label": "Video 01 to 09",
+  "from_system": 46,
+  "from_label": "Video 01 to 18",
   "milestone": 1000,
   "milestone_note": "unlocks TikTok LIVE"
  },
@@ -107,20 +107,20 @@
    "name": "Video 08",
    "topic": "Sharing a goal",
    "pct": 34,
-   "follows": 8
+   "follows": 11
   },
   {
    "rank": 5,
    "name": "Video 05",
    "topic": "Time estimates",
    "pct": 32,
-   "follows": 11
+   "follows": 12
   }
  ],
  "coming_up": [
   {
-   "text": "Still posting: Hook style · 18 of 85 out. Answer about a week after the last version is posted.",
-   "done": 18,
+   "text": "Still posting: Hook style · 4 of 85 out. Answer about a week after the last version is posted.",
+   "done": 4,
    "total": 85
   },
   {
