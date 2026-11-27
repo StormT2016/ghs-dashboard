@@ -1,13 +1,13 @@
 {
- "updated": "Fri 13 Nov, 1:16 pm",
- "numbers_from": "2026-11-13",
+ "updated": "Fri 27 Nov, 1:15 pm",
+ "numbers_from": "2026-11-27",
  "account": "@goodstarthabits",
  "job": {
-  "title": "Film Videos 41 to 50.",
+  "title": "Film Videos 61 to 70.",
   "detail": "The first set of ten for the next test. One hook each. Nothing else needs you."
  },
  "watched": {
-  "pct": 31,
+  "pct": 40,
   "baseline": 24
  },
  "hold3": {
@@ -17,8 +17,8 @@
  "followers": {
   "count": 118,
   "as_of": "2026-11-11",
-  "from_system": 46,
-  "from_label": "Video 01 to 19",
+  "from_system": 34,
+  "from_label": "Video 33 to 48",
   "milestone": 1000,
   "milestone_note": "unlocks TikTok LIVE"
  },
@@ -37,17 +37,17 @@
    },
    {
     "title": "Film",
-    "done": 0,
+    "done": 20,
     "total": 30,
-    "state": "Not started",
-    "detail": "Next: Videos 41 to 50."
+    "state": "In progress",
+    "detail": "20 of 30 filmed. Next: 61 to 70."
    },
    {
     "title": "Edit",
-    "done": 0,
+    "done": 17,
     "total": 30,
-    "state": "Not started",
-    "detail": "Starts when the clips reach the Inbox."
+    "state": "In progress",
+    "detail": "41 to 59 done. 51 to 60 being edited now."
    },
    {
     "title": "Post",
@@ -83,38 +83,38 @@
  "top": [
   {
    "rank": 1,
-   "name": "Video 03",
-   "topic": "What procrastination is about",
-   "pct": 46,
-   "follows": 4
+   "name": "Video 42",
+   "topic": "Reperceiving and decentring",
+   "pct": 60,
+   "follows": 5
   },
   {
    "rank": 2,
-   "name": "Video 04",
-   "topic": "“Why am I like this?”",
-   "pct": 44,
-   "follows": 6
-  },
-  {
-   "rank": 3,
-   "name": "Video 09",
-   "topic": "What’s behind procrastination",
-   "pct": 38,
+   "name": "Video 39",
+   "topic": "Hedonic adaptation",
+   "pct": 54,
    "follows": 7
   },
   {
+   "rank": 3,
+   "name": "Video 46",
+   "topic": "Cue–response associations",
+   "pct": 50,
+   "follows": 2
+  },
+  {
    "rank": 4,
-   "name": "Video 08",
-   "topic": "Sharing a goal",
-   "pct": 34,
-   "follows": 11
+   "name": "Video 44",
+   "topic": "Upward and downward counterfactual thinking",
+   "pct": 46,
+   "follows": 7
   },
   {
    "rank": 5,
-   "name": "Video 05",
-   "topic": "Time estimates",
-   "pct": 32,
-   "follows": 12
+   "name": "Video 40",
+   "topic": "Social presence",
+   "pct": 44,
+   "follows": 2
   }
  ],
  "coming_up": [
