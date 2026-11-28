@@ -1,24 +1,24 @@
 {
- "updated": "Fri 27 Nov, 1:15 pm",
- "numbers_from": "2026-11-27",
+ "updated": "Sat 28 Nov, 1:15 pm",
+ "numbers_from": "2026-11-28",
  "account": "@goodstarthabits",
  "job": {
   "title": "Film Videos 61 to 70.",
   "detail": "The first set of ten for the next test. One hook each. Nothing else needs you."
  },
  "watched": {
-  "pct": 40,
+  "pct": 39,
   "baseline": 24
  },
  "hold3": {
-  "pct": 67,
+  "pct": 69,
   "baseline": 58
  },
  "followers": {
   "count": 118,
   "as_of": "2026-11-11",
-  "from_system": 34,
-  "from_label": "Video 33 to 48",
+  "from_system": 38,
+  "from_label": "Video 35 to 50",
   "milestone": 1000,
   "milestone_note": "unlocks TikTok LIVE"
  },
@@ -44,10 +44,10 @@
    },
    {
     "title": "Edit",
-    "done": 17,
+    "done": 18,
     "total": 30,
     "state": "In progress",
-    "detail": "41 to 59 done. 51 to 60 being edited now."
+    "detail": "41 to 59 done. 57 to 60 being edited now."
    },
    {
     "title": "Post",
@@ -106,7 +106,7 @@
    "rank": 4,
    "name": "Video 44",
    "topic": "Upward and downward counterfactual thinking",
-   "pct": 46,
+   "pct": 47,
    "follows": 7
   },
   {
